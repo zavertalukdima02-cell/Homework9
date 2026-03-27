@@ -2,7 +2,7 @@ import java.util.Arrays;
 
 public class Main {
     public static void main(String[] args) {
-        System.out.println("Задача 1");
+        System.out.println("Задача  1");
         int[] inputArray1 = {91, 1115, 765, 350, 400};
         int sum = 0;
         int max = inputArray1[0];
@@ -34,7 +34,7 @@ public class Main {
                 System.out.print(result + " ");
             }
             System.out.println();
-            //Задача 2
+            //Задача  2
             System.out.println("Задача 2");
             int[] inputArray2 = {800, 2500, 4300, 200, 3250};
             float[] outputArray2 = new float[inputArray2.length];
@@ -47,7 +47,7 @@ public class Main {
             System.out.println(Arrays.toString(inputArray2));
             System.out.println(Arrays.toString(outputArray2));
 
-            //Задача 3
+            //Задача  3
             System.out.println("Задача 3");
             int[] inputArray3 = {3000, 4500, 6000, 5300, 7000};
             boolean[] outputArray3 = new boolean[inputArray3.length];
@@ -65,7 +65,7 @@ public class Main {
             System.out.println(Arrays.toString(inputArray3));
             System.out.println(Arrays.toString(outputArray3));
 
-            //Задача 4
+            //Задача  4
             System.out.println("Задача 4");
             int[] inputArray4 = {100, 50, 25, -10, 30};
             boolean outputArray4 = true;
@@ -78,7 +78,7 @@ public class Main {
             System.out.println(Arrays.toString(inputArray4));
             System.out.println(outputArray4);
 
-            //Задача 5
+            //Задача  5
             System.out.println("Задача 5");
             int[] inputArray5 = {100, -50, 200, 0, 300};
 
